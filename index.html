@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acceso — Transporte Escolar Chino y Nacho</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <div class="escena" aria-hidden="true">
+    <div class="sol"></div>
+    <div class="nube nube-1"></div>
+    <div class="nube nube-2"></div>
+
+    <div class="escuela">
+      <div class="techo"></div>
+      <div class="cartel-escuela">ESCUELA</div>
+      <div class="edificio">
+        <div class="ventana"></div>
+        <div class="ventana"></div>
+        <div class="puerta-escuela"></div>
+        <div class="ventana"></div>
+        <div class="ventana"></div>
+      </div>
+    </div>
+
+    <div class="arbol arbol-1"></div>
+    <div class="arbol arbol-2"></div>
+
+    <div class="carretera">
+      <div class="lineas-carretera"></div>
+    </div>
+
+    <div class="carril-bus">
+      <div class="bus-escolar">
+        <div class="techo-bus"></div>
+        <div class="ventanas-bus">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="franja-bus">CHINO Y NACHO</div>
+        <div class="rueda rueda-1"></div>
+        <div class="rueda rueda-2"></div>
+      </div>
+    </div>
+  </div>
+
+  <main class="contenedor-acceso">
+    <div class="encabezado-acceso">
+      <div class="insignia">🚌 TRANSPORTE EDUCATIVO</div>
+      <h1 id="titulo-bienvenida">¡Bienvenido!</h1>
+      <p>Transporte Escolar y Universitario "Chino y Nacho"</p>
+    </div>
+
+    <form id="formulario-acceso" action="dashboard.html" method="get">
+      <div class="selector-modo" id="selector-modo-acceso">
+        <button type="button" class="pestana-modo activa" id="pestana-login">Iniciar Sesión</button>
+        <button type="button" class="pestana-modo" id="pestana-registro">Registro</button>
+      </div>
+
+      <div class="campo" id="campo-usuario">
+        <label for="usuario">USUARIO</label>
+        <input
+          type="text"
+          id="usuario"
+          name="usuario"
+          placeholder="Ingresa tu usuario o nombre"
+          required
+        >
+      </div>
+
+      <div class="campo campo-extra" id="campo-gmail">
+        <label for="correo-gmail">CORREO GMAIL / INSTITUCIONAL</label>
+        <input
+          type="email"
+          id="correo-gmail"
+          name="correo-gmail"
+          placeholder="ejemplo@gmail.com o institucion@edu.bo"
+        >
+      </div>
+
+      <div class="campo campo-extra" id="campo-telefono">
+        <label for="telefono-acceso">TELÉFONO / CELULAR</label>
+        <input
+          type="tel"
+          id="telefono-acceso"
+          name="telefono-acceso"
+          placeholder="Ej. 70012345"
+        >
+      </div>
+
+      <div class="campo campo-extra" id="campo-perfil">
+        <label for="tipo-institucion">TIPO DE INSTITUCIÓN / PERFIL</label>
+        <select id="tipo-institucion" name="tipo-institucion">
+          <option value="Unidad Educativa">Unidad Educativa (Colegio)</option>
+          <option value="Universidad">Universidad</option>
+          <option value="Padre / Tutor">Padre de Familia / Tutor</option>
+          <option value="Estudiante">Estudiante</option>
+          <option value="Conductor / Operador">Conductor / Operador</option>
+        </select>
+      </div>
+
+      <div class="campo campo-extra" id="campo-ruta-interes">
+        <label for="ruta-interes">RUTA DE INTERÉS</label>
+        <select id="ruta-interes" name="ruta-interes">
+          <option value="Plaza Triangular">Plaza Triangular</option>
+          <option value="UNIVALLE">UNIVALLE</option>
+          <option value="Terminal de Buses">Terminal de Buses</option>
+          <option value="4.ª Ruta en Pruebas (Ceja / Autopista)">4.ª Ruta en Pruebas (Ceja / Autopista)</option>
+        </select>
+      </div>
+
+      <div class="campo" id="campo-contrasena">
+        <label for="contrasena">CONTRASEÑA</label>
+        <div class="caja-contrasena" id="caja-contrasena">
+          <input
+            type="password"
+            id="contrasena"
+            name="contrasena"
+            placeholder="Ingresa tu contraseña"
+            required
+          >
+          <button type="button" id="boton-ver-clave" aria-label="Mostrar contraseña">👁</button>
+        </div>
+      </div>
+
+      <div class="campo campo-extra" id="campo-confirmar-clave">
+        <label for="confirmar-contrasena">CONFIRMAR CONTRASEÑA</label>
+        <input
+          type="password"
+          id="confirmar-contrasena"
+          name="confirmar-contrasena"
+          placeholder="Repite tu contraseña"
+        >
+      </div>
+
+      <div class="opciones" id="opciones-acceso">
+        <label class="recordar">
+          <input type="checkbox" id="recordarme" name="recordarme">
+          Recordarme
+        </label>
+        <a href="introduccion.html" id="enlace-ayuda">Página Principal</a>
+      </div>
+
+      <button class="boton-ingresar" type="submit" id="boton-ingresar">
+        <span id="texto-boton-acceso">INGRESAR AL PANEL</span>
+        <span>➜</span>
+      </button>
+
+      <p id="mensaje-estado" class="mensaje" role="status"></p>
+    </form>
+  </main>
+
+  <script src="./js/acceso.js"></script>
+</body>
+</html>

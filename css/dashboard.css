@@ -1,0 +1,86 @@
+:root {
+  --color-amarillo: #f3a900;
+  --degradado-amarillo: linear-gradient(100deg, #ffda38, #f3a900);
+  --azul-oscuro: #163a59;
+  --fondo-menu: #11293f;
+}
+
+body {
+  background-color: #f4f7f6;
+  font-family: Arial, sans-serif;
+  color: #314e64;
+}
+
+/* Menú Lateral */
+#menu-lateral {
+  background-color: var(--fondo-menu);
+  box-shadow: 4px 0 20px rgba(18, 51, 76, 0.15);
+}
+
+#menu-lateral h4 {
+  color: #ffda38;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.subtitulo-menu {
+  color: #a0aec0;
+  letter-spacing: 2px;
+}
+
+#menu-lateral .nav-link {
+  color: #a0aec0;
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+#menu-lateral .nav-link:hover {
+  background-color: rgba(255, 218, 56, 0.12);
+  color: #ffda38;
+}
+
+#menu-lateral .nav-link.active {
+  background: var(--degradado-amarillo);
+  color: #23303a;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(220, 169, 40, 0.3);
+}
+
+/* Encabezados */
+h1, h2, h5 {
+  color: var(--azul-oscuro);
+  font-weight: 800;
+}
+
+/* Tarjetas */
+.card {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 8px 24px rgba(18, 51, 76, 0.08);
+}
+
+/* Botón Principal */
+.btn-amarillo {
+  background: var(--degradado-amarillo);
+  border: 0;
+  color: #23303a;
+  font-weight: 800;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(220, 169, 40, 0.3);
+}
+
+.btn-amarillo:hover {
+  background: linear-gradient(100deg, #ffe359, #e09b00);
+  color: #23303a;
+}
+
+/* Tablas */
+.table thead th {
+  background-color: var(--azul-oscuro);
+  color: white;
+  border: none;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(255, 218, 56, 0.08);
+}

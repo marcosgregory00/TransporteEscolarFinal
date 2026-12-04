@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transporte Escolar y Universitario Chino y Nacho — Introducción</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./css/dashboard.css">
+  <link rel="stylesheet" href="./css/introduccion.css">
+</head>
+<body class="intro-body">
+
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-3" id="navbar-introduccion">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2 marca-intro" href="introduccion.html">
+        <span>🚌</span>
+        <span>CHINO Y NACHO</span>
+        <span class="badge badge-oro small">TRANSPORTE EDUCATIVO</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navComercial" aria-controls="navComercial" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navComercial">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#propuesta">Propuesta</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#rutas-servicio">Rutas y Límites</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#visualizacion-dashboard">Mapa y Tabla</a></li>
+          <li class="nav-item">
+            <a class="btn btn-sm btn-outline-dark px-3 rounded-pill" href="index.html">Iniciar Sesión</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-sm btn-amarillo px-3 rounded-pill" id="boton-registro-nav" href="index.html?modo=registro">
+              <i class="bi bi-person-plus me-1"></i> Registro
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4 py-md-5" id="contenido-introduccion">
+
+    <!-- Hero Comercial -->
+    <section class="hero-comercial mb-5" id="seccion-hero">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <span class="badge badge-oro px-3 py-2 rounded-pill mb-3">
+            SERVICIO PARA UNIDADES EDUCATIVAS Y UNIVERSIDADES
+          </span>
+          <h1 class="display-6 fw-bold text-white mb-3">
+            Transporte escolar y universitario seguro, puntual y con rutas delimitadas
+          </h1>
+          <p class="lead text-light opacity-90 mb-4">
+            <strong>Transporte Escolar y Universitario "Chino y Nacho"</strong> ofrece traslados
+            programados para colegios y universidades con tramos definidos de calle a calle,
+            paradas ordenadas y control estricto de <strong>15 pasajeros por minibús</strong>.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="index.html?modo=registro" class="btn btn-amarillo px-4 py-3" id="boton-registro-hero">
+              <i class="bi bi-person-plus-fill me-1"></i> Registro
+            </a>
+            <a href="index.html" class="btn btn-outline-light px-4 py-3 rounded-3 fw-bold" id="boton-login-hero">
+              <i class="bi bi-box-arrow-in-right me-1"></i> Iniciar Sesión
+            </a>
+            <a href="#visualizacion-dashboard" class="btn btn-outline-warning px-3 py-3 rounded-3 fw-bold">
+              <i class="bi bi-map me-1"></i> Explorar Rutas en Vivo
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card border-0 shadow text-dark p-3 tarjeta-resumen-intro">
+            <div class="card-body">
+              <h6 class="text-uppercase text-muted fw-bold small mb-3">Indicadores del Servicio</h6>
+              <div class="d-flex justify-content-between border-bottom pb-2 mb-2">
+                <span>Capacidad por minibús</span>
+                <strong>Máx. 15 pasajeros</strong>
+              </div>
+		<div class="d-flex justify-content-between border-bottom pb-2 mb-2">
+                <span>Rutas delimitadas</span>
+                <strong>3 base + 1 en pruebas</strong>
+              </div>
+              <div class="d-flex justify-content-between border-bottom pb-2 mb-2">
+                <span>Paradas activas</span>
+                <strong>16 puntos georreferenciados</strong>
+              </div>
+              <div class="d-flex justify-content-between">
+                <span>Cobertura institucional</span>
+                <strong>Colegios y Universidades</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Propuesta de Valor -->
+    <section id="propuesta" class="mb-5">
+      <div class="mb-4">
+        <h2 class="h3 mb-1">Beneficios Clave de la Propuesta</h2>
+        <p class="text-muted mb-0">
+          Ventajas operativas diseñadas para unidades educativas, universidades, padres y estudiantes.
+        </p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 p-3">
+            <div class="card-body">
+              <div class="icono-propuesta"><i class="bi bi-shield-check"></i></div>
+              <h5 class="card-title">Cupos Controlados</h5>
+              <p class="card-text small text-muted mb-0">
+                Límite máximo de 15 pasajeros por unidad para evitar sobreocupación y garantizar comodidad.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 p-3">
+            <div class="card-body">
+              <div class="icono-propuesta"><i class="bi bi-signpost-2-fill"></i></div>
+              <h5 class="card-title">Tramos Delimitados</h5>
+              <p class="card-text small text-muted mb-0">
+                Cada ruta establece un inicio y fin exacto de calle a calle con paradas intermedias ordenadas.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 p-3">
+            <div class="card-body">
+              <div class="icono-propuesta"><i class="bi bi-clock-history"></i></div>
+              <h5 class="card-title">Puntualidad por Turno</h5>
+              <p class="card-text small text-muted mb-0">
+                Horarios organizados en turnos de Mañana, Tarde y Noche con registro de tiempos por parada.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 p-3">
+            <div class="card-body">
+              <div class="icono-propuesta"><i class="bi bi-building-check"></i></div>
+              <h5 class="card-title">Apto para Instituciones</h5>
+              <p class="card-text small text-muted mb-0">
+                Disponible para cualquier unidad educativa o universidad ubicada dentro de los corredores.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rutas con Límites de Calle A a Calle B y Paradas -->
+    <section id="rutas-servicio" class="mb-5">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-4">
+        <div>
+          <h2 class="h3 mb-1">Rutas, Límites de Tramo y Paradas</h2>
+          <p class="text-muted mb-0">
+            Cada corredor define su calle de inicio, calle de destino y paradas intermedias en secuencia.
+          </p>
+        </div>
+        <span class="badge bg-warning text-dark fw-bold px-3 py-2">3 Rutas Base + 1 en Pruebas</span>
+      </div>
+
+      <div class="row g-4">
+        <!-- Ruta 1 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge bg-dark">Ruta Base 1</span>
+                <span class="badge bg-light text-dark border">Mañana / Tarde</span>
+              </div>
+              <h5 class="card-title mb-2">Plaza Triangular</h5>
+              <div class="caja-limite mb-3">
+                <div><strong>Desde:</strong> Plaza Triangular (Av. Busch / Calle Díaz Romero)</div>
+                <div><strong>Hasta:</strong> Plaza San Francisco / Av. Mariscal Santa Cruz</div>
+              </div>
+              <p class="small fw-bold text-uppercase text-muted mb-2">Paradas del recorrido:</p>
+              <ol class="small ps-3 mb-0 lista-paradas-ruta">
+                <li><strong>Plaza Triangular</strong> (Av. Busch y C. Díaz Romero) — <em>0 min</em></li>
+                <li><strong>Estadio Hernando Siles</strong> (Calle Hugo Estrada) — <em>6 min</em></li>
+                <li><strong>Av. Camacho</strong> (esquina Calle Bueno) — <em>12 min</em></li>
+                <li><strong>Plaza San Francisco</strong> (Av. Mariscal Santa Cruz) — <em>18 min</em></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ruta 2 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge bg-dark">Ruta Base 2</span>
+                <span class="badge bg-light text-dark border">Mañana / Tarde / Noche</span>
+              </div>
+              <h5 class="card-title mb-2">UNIVALLE</h5>
+              <div class="caja-limite mb-3">
+                <div><strong>Desde:</strong> Av. 6 de Agosto / Calle Campos (Sopocachi)</div>
+                <div><strong>Hasta:</strong> Campus UNIVALLE (Av. Argentina / Calle Cuba)</div>
+              </div>
+              <p class="small fw-bold text-uppercase text-muted mb-2">Paradas del recorrido:</p>
+              <ol class="small ps-3 mb-0 lista-paradas-ruta">
+                <li><strong>Av. 6 de Agosto y Calle Campos</strong> (Sopocachi) — <em>0 min</em></li>
+                <li><strong>Plaza Isabel la Católica</strong> (Av. Arce) — <em>5 min</em></li>
+                <li><strong>Puente de las Américas</strong> (conexión Miraflores) — <em>10 min</em></li>
+                <li><strong>Campus UNIVALLE</strong> (Av. Argentina y Calle Cuba) — <em>16 min</em></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ruta 3 -->
+        <div class="col-md-6">
+          <div class="card h-100 p-3">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge bg-dark">Ruta Base 3</span>
+                <span class="badge bg-light text-dark border">Mañana / Tarde</span>
+              </div>
+              <h5 class="card-title mb-2">Terminal de Buses</h5>
+              <div class="caja-limite mb-3">
+                <div><strong>Desde:</strong> Terminal de Buses (Av. Perú / Calle Uruguay)</div>
+                <div><strong>Hasta:</strong> Plaza del Estudiante / Av. Villazón</div>
+              </div>
+              <p class="small fw-bold text-uppercase text-muted mb-2">Paradas del recorrido:</p>
+              <ol class="small ps-3 mb-0 lista-paradas-ruta">
+                <li><strong>Terminal de Buses La Paz</strong> (Av. Perú y C. Uruguay) — <em>0 min</em></li>
+                <li><strong>Av. Montes</strong> (altura Calle Bozo) — <em>7 min</em></li>
+                <li><strong>El Prado</strong> (Av. 16 de Julio / Calle Campero) — <em>13 min</em></li>
+                <li><strong>Plaza del Estudiante</strong> (Av. Villazón) — <em>18 min</em></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ruta 4 Sugerida -->
+<div class="col-md-6">
+          <div class="card h-100 p-3 tarjeta-ruta-sugerida">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge badge-oro">4.ª Ruta en Pruebas</span>
+                <span class="badge bg-warning-subtle text-dark border">Fase Piloto / Evaluación</span>
+              </div>
+              <h5 class="card-title mb-2">Corredor Ceja / Autopista</h5>
+              <div class="caja-limite mb-3">
+                <div><strong>Desde:</strong> La Ceja El Alto (Av. 6 de Marzo / Calle 1)</div>
+                <div><strong>Hasta:</strong> Av. Montes / Plaza San Francisco (La Paz)</div>
+              </div>
+              <p class="small fw-bold text-uppercase text-muted mb-2">Paradas del recorrido:</p>
+              <ol class="small ps-3 mb-0 lista-paradas-ruta">
+                <li><strong>La Ceja — Calle 1</strong> (Av. 6 de Marzo) — <em>0 min</em></li>
+                <li><strong>Peaje Autopista</strong> (inicio descenso La Paz–El Alto) — <em>8 min</em></li>
+                <li><strong>Av. Perú / Viaducto</strong> (enlace zona norte) — <em>16 min</em></li>
+                <li><strong>Plaza San Francisco</strong> (Av. Montes) — <em>22 min</em></li>
+              </ol>
+            </div>
+          </div>
+        </div>      
+      </div>
+    </section>
+
+    <!-- Visualización estilo Dashboard (Tarjetas KPI + Mapa + Tabla Interactiva) -->
+    <section id="visualizacion-dashboard" class="mb-5">
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+        <div>
+          <h2 class="h3 mb-1">Visualización Operativa de Rutas (Vista Previa del Panel)</h2>
+          <p class="text-muted mb-0">
+            Selecciona una ruta para inspeccionar su límite de calles, paradas, horarios y ubicación en el mapa.
+          </p>
+        </div>
+        <span class="badge bg-warning text-dark fw-bold px-3 py-2" id="contador-paradas-intro">16 paradas en 4 rutas</span>
+      </div>
+
+      <!-- 4 Tarjetas resumen estilo dashboard.html -->
+      <div class="row g-3 mb-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="card p-3 h-100">
+            <div class="card-body">
+              <h6 class="text-muted text-uppercase small fw-bold">Flota Activa</h6>
+              <h3 class="mb-1">4 / 4</h3>
+              <span class="text-success small fw-bold">Minibuses asignados</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card p-3 h-100">
+            <div class="card-body">
+              <h6 class="text-muted text-uppercase small fw-bold">Rutas Delimitadas</h6>
+              <h3 class="mb-1">4</h3>
+              <span class="text-primary small fw-bold">3 base + 1 en Pruebas</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card p-3 h-100">
+            <div class="card-body">
+              <h6 class="text-muted text-uppercase small fw-bold">Capacidad Total</h6>
+              <h3 class="mb-1">60</h3>
+              <span class="text-dark small fw-bold">15 cupos por unidad</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="card p-3 h-100">
+            <div class="card-body">
+              <h6 class="text-muted text-uppercase small fw-bold">Paradas Cubiertas</h6>
+              <h3 class="mb-1">16</h3>
+              <span class="text-warning small fw-bold">Tramos verificados</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mapa y Selector Interactivo estilo Dashboard -->
+      <div class="row g-4 mb-4">
+        <div class="col-lg-5">
+          <div class="card p-3 h-100">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h5 class="card-title mb-3">Selector de Corredor</h5>
+                <div class="d-grid gap-2 mb-3" id="botones-filtro-ruta">
+                  <button type="button" class="btn btn-amarillo text-start boton-ruta-filtro" data-ruta="todas">
+                    <i class="bi bi-grid-fill me-2"></i> Todas las rutas (16 paradas)
+                  </button>
+                  <button type="button" class="btn btn-outline-dark text-start boton-ruta-filtro" data-ruta="Plaza Triangular">
+                    <i class="bi bi-signpost me-2"></i> Ruta 1: Plaza Triangular → Plaza San Francisco
+                  </button>
+                  <button type="button" class="btn btn-outline-dark text-start boton-ruta-filtro" data-ruta="UNIVALLE">
+                    <i class="bi bi-mortarboard me-2"></i> Ruta 2: Av. 6 de Agosto → Campus UNIVALLE
+                  </button>
+                  <button type="button" class="btn btn-outline-dark text-start boton-ruta-filtro" data-ruta="Terminal de Buses">
+                    <i class="bi bi-bus-front me-2"></i> Ruta 3: Terminal de Buses → Plaza del Estudiante
+                  </button>
+                  <button type="button" class="btn btn-outline-dark text-start boton-ruta-filtro" data-ruta="Corredor Ceja / Autopista">
+                    <i class="bi bi-plus-circle me-2"></i> Ruta 4 (En Pruebas): La Ceja → Plaza San Francisco
+                  </button>
+                </div>
+              </div>
+              <div class="caja-limite small" id="detalle-limite-seleccionado">
+                <strong>Vista general:</strong> Mostrando las 4 rutas y sus límites de calle A a calle B.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card p-3 h-100">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
+                <h5 class="card-title mb-0" id="titulo-mapa-ruta">Mapa General de Cobertura (La Paz y El Alto)</h5>
+                <a id="enlace-maps-externo" href="https://www.google.com/maps?q=-16.5000,-68.1250" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-primary">
+                  Abrir en Google Maps
+                </a>
+              </div>
+              <div class="ratio ratio-16x9 rounded overflow-hidden border">
+                <iframe
+                  id="iframe-mapa-rutas"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=-68.1750%2C-16.5250%2C-68.1050%2C-16.4850&layer=mapnik"
+                  title="Mapa de rutas de transporte escolar y universitario">
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabla estilo dashboard.html -->
+      <div class="card p-3">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+            <h5 class="card-title mb-0">Secuencia de Paradas y Límites por Ruta</h5>
+            <span class="small text-muted" id="subtitulo-tabla-rutas">Mostrando todas las paradas</span>
+          </div>
+          <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+              <thead>
+                <tr>
+                  <th>Ruta</th>
+                  <th>Orden</th>
+                  <th>Parada</th>
+                  <th>Calles / Referencia</th>
+                  <th>Tramo Límite (A → B)</th>
+                  <th>Tiempo</th>
+                  <th>Mapa</th>
+                </tr>
+              </thead>
+              <tbody id="cuerpo-tabla-intro-rutas">
+                <!-- Se llena dinámicamente con ./js/introduccion.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Llamado a la acción final -->
+    <section id="instituciones" class="mb-4">
+      <div class="card p-4">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <h2 class="h4 mb-2">Servicio Disponible para Colegios y Universidades</h2>
+            <p class="text-muted mb-2">
+              Cualquier unidad educativa o universidad ubicada dentro de estos corredores puede solicitar
+              cobertura o registrar su cuenta institucional en el sistema.
+            </p>
+            <p class="small text-secondary mb-0" id="estado-introduccion"></p>
+          </div>
+          <div class="col-lg-4 d-grid gap-2">
+            <a href="index.html?modo=registro" class="btn btn-amarillo py-3" id="boton-registro-cta">
+              <i class="bi bi-person-plus me-1"></i> Registro
+            </a>
+            <a href="dashboard.html" class="btn btn-outline-dark py-2">
+              <i class="bi bi-speedometer2 me-1"></i> Entrar al Panel Completo
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/introduccion.js"></script>
+</body>
+</html>
